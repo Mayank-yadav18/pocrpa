@@ -1,0 +1,15 @@
+node_modules/
+dist/
+target/
+data/
+backups/
+env/prod.env
+env/test.env
+.env
+*.log
+.idea/
+.vscode/
+pocrpa-images.tar
+
+env/dev.env
+_upload/
